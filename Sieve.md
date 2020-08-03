@@ -1,5 +1,5 @@
-### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#recipe)
-### [Results](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#results)
+### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#recipe-1)
+### [Results](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#results-1)
 
 # Sieve
 The sieve is how you get most of your resources. Pretty much everything can be obtained by sifting a block in the sieve. To place a block in the sieve, simply right click the sieve with the block that you want to sift. Continue right clicking until the block is gone to obtain your resources.

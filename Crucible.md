@@ -1,4 +1,4 @@
-### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#recipe)
+### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#recipe-1)
 ### [Water Meltables](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#wooden-crucible-meltable-items)
 ### [Lava Meltables](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#fired-crucible-meltable-items)
 
