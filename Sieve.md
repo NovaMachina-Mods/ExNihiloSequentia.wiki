@@ -8,3 +8,6 @@ The sieve is how you get most of your resources. Pretty much everything can be o
 - 4x Wood Plank (Any)
 - 1x Wood Slab (Any)
 - 2x Stick
+
+## Results
+Following are the blocks that can be sifted and the drops obtainable with thier respective percentages.
