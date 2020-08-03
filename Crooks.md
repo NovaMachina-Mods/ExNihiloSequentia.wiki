@@ -3,7 +3,7 @@ Crooks are used to obtain resources from leaves. Silkworms can only be obtained 
 
 ## Recipes
 ### Wooden Crook
-![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/crook_wooden.png)
+![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/crook_wood.png)
 
 ### Stone Crook
 ![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/crook_stone.png)
