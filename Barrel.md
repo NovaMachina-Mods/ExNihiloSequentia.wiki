@@ -1,3 +1,10 @@
+### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barreol#recipe)
+### [Fluid Transformation](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#fluid-transformation)
+### [Fluid Block Transformation](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#fluid-block-transformation)
+### [Fluid On Top](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#fluid-on-top)
+### [Mob Spawning](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#mob-spawning)
+### [Compostable Blocks and Items](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#compostable-blocks-and-items)
+
 # Barrel
 The barrel has a wide range of uses. You can use it to compost organics into dirt, transform one fluid into another, transform a fluid into a block with an item, and spawn mobs. When in the rain, the barrel will collect water. Right click the barrel to get a block out of the barrel. Right click the barrel with a bucket to add or remove a fluid.
 

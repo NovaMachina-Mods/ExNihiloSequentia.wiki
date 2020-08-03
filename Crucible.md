@@ -1,3 +1,7 @@
+### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#recipe)
+### [Water Meltables](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#wooden-crucible-meltable-items)
+### [Lava Meltables](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible#fired-crucible-meltable-items)
+
 # Crucible
 The crucible is used to melt various blocks and items into fluids. Right click the barrel to place an item or block into the crucible. Place a heat source under the barrel to begin the melting process. Once a barrel is full, right click with a bucket to add or remove a fluid.
 
