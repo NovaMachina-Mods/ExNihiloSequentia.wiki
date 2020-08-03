@@ -4,7 +4,7 @@ The sieve is how you get most of your resources. Pretty much everything can be o
 **Warning**: Once a block is partially sieved it is suck in the sieve until you finish sifting.
 
 ## Recipe
-![](/images/recipes/sieve.png)
+![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/sieve.png)
 - 4x Wood Plank (Any)
 - 1x Wood Slab (Any)
 - 2x Stick

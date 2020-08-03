@@ -2,6 +2,6 @@ Welcome to the ExNihiloSequentia wiki!
 
 This is still a work in progress.
 
-## [Sieve](./Sieve.md)
-## [Barrel](./Barrel.md)
-## [Crucible](./Crucible.md)
+## [Sieve](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve)
+## [Barrel](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel)
+## [Crucible](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crucible)
