@@ -1,7 +1,7 @@
-### [Blazing Doll]()
-### [Creeping Doll]()
-### [Floating Doll]()
-### [Protecting Doll]()
+### [Blazing Doll](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Dolls#blazing-doll-1)
+### [Creeping Doll](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Dolls#creeping-doll-1)
+### [Floating Doll](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Dolls#floating-doll-1)
+### [Protecting Doll](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Dolls#protecting-doll-1)
 
 # Dolls
 Dolls are used to spawn mobs in a barrel. To spawn a mob craft the doll for the entity you want to spawn and the right click on a barrel with the right fluid in it to spawn (See [Barrel Mob Spawning](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#mob-spawning-1))
