@@ -4,7 +4,7 @@
 ### [Protecting Doll](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Dolls#protecting-doll-1)
 
 # Dolls
-Dolls are used to spawn mobs in a barrel. To spawn a mob craft the doll for the entity you want to spawn and the right click on a barrel with the right fluid in it to spawn (See [Barrel Mob Spawning](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#mob-spawning-1))
+Dolls are used to spawn mobs in a barrel. To spawn a mob craft the doll for the entity you want to spawn and then right click on a barrel with the right fluid in it to spawn (See [Barrel Mob Spawning](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Barrel#mob-spawning-1))
 
 ## Recipes
 
