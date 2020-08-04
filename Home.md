@@ -10,6 +10,7 @@ ____
 ## [Crooks](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Crooks)
 ## [Hammers](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Hammers)
 ## [Dolls](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Dolls)
+## [Misc Recipes](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Misc)
 ____
 In the works:
 - Adding editable JSON registries for customization of the mod.

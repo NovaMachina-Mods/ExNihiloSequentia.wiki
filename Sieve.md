@@ -1,8 +1,9 @@
 ### [Recipe](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#recipe-1)
+### [Meshes](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#meshes-1)
 ### [Results](https://github.com/NovaMachina/ExNihiloSequentia/wiki/Sieve#results-1)
 
 # Sieve
-The sieve is how you get most of your resources. Pretty much everything can be obtained by sifting a block in the sieve. To place a block in the sieve, simply right click the sieve with the block that you want to sift. Continue right clicking until the block is gone to obtain your resources.
+The sieve is how you get most of your resources. Pretty much everything can be obtained by sifting a block in the sieve. You will need to place a mesh in the sieve before you can use it. To place a block in the sieve, simply right click the sieve with the block that you want to sift. Continue right clicking until the block is gone to obtain your resources.
 
 **Warning**: Once a block is partially sieved it is suck in the sieve until you finish sifting.
 
@@ -11,6 +12,21 @@ The sieve is how you get most of your resources. Pretty much everything can be o
 - 4x Wood Plank (Any)
 - 1x Wood Slab (Any)
 - 2x Stick
+
+## Meshes
+Meshes are used to obtain resources from the sieve. Different meshes have different drop chances. General rule of thumb is the more it costs to make a mesh, the better chances to drop resources.
+
+## String Mesh
+![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/mesh_string.png)
+
+## Flint Mesh
+![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/flint_.png)
+
+## Iron Mesh
+![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/iron_string.png)
+
+## Diamond Mesh
+![](https://github.com/NovaMachina/ExNihiloSequentia/wiki/images/recipes/diamond_string.png)
 
 ## Results
 Following are the blocks that can be sifted and the drops obtainable with thier respective percentages. Multiple "Results" entries means that an item can drop more than once with the respective percentage. (i.e. The Stone Pebble has a drop rate of 2 pebbles 100% of the time with a chance of a third and fourth pebble 50% of the time and a fifth and sixth pebble 10% of the time.)
