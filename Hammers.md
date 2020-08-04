@@ -1,5 +1,5 @@
 # Hammers
-Hammers are used to break blocks down into other blocks. The only difference between crooks is their durability.
+Hammers are used to break blocks down into other blocks. The only difference between hammers is their durability.
 
 ## Recipes
 ### Wooden Hammer
