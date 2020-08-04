@@ -14,3 +14,5 @@ ____
 In the works:
 - Adding editable JSON registries for customization of the mod.
 - Incorporating blocks and items from 1.13-1.15 (potentially 1.16)
+- JEI and WAILA integration.
+- Inter-mod compatability.
