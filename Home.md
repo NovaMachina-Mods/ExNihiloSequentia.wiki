@@ -19,4 +19,4 @@ In the works:
 - JEI and WAILA integration.
 - Inter-mod compatibility.
 
-[https://ex-nihilo-sequentia.readthedocs.io/en/latest/]: https://ex-nihilo-sequentia.readthedocs.io/en/latest/
+[https://ex-nihilo-sequentia.readthedocs.io/en/stable/]: https://ex-nihilo-sequentia.readthedocs.io/en/stable/
