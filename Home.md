@@ -1,6 +1,6 @@
 # Welcome to the Ex Nihilo: Sequentia Wiki!
 
-# There is a new Wiki. Go to: [https://ex-nihilo-sequentia.readthedocs.io/en/latest/]. This one is out of date.
+# There is a new Wiki. Go to: [https://ex-nihilo-sequentia.readthedocs.io/]. This one is out of date.
 
 *This mod is pretty new and is still under active development. I'm sure there are things that are broken. If you would like to report an issue or make a suggestion, go [here](https://github.com/NovaMachina/ExNihiloSequentia/issues).*
 
@@ -19,4 +19,4 @@ In the works:
 - JEI and WAILA integration.
 - Inter-mod compatibility.
 
-[https://ex-nihilo-sequentia.readthedocs.io/en/latest/]: https://ex-nihilo-sequentia.readthedocs.io/en/latest/
+[https://ex-nihilo-sequentia.readthedocs.io/]: https://ex-nihilo-sequentia.readthedocs.io/
